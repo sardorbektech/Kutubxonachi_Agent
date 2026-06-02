@@ -7,7 +7,7 @@ A FastAPI backend that exposes a knowledge-base Q&A service backed by four RAG s
 ## Project structure
 
 ```
-rag_api/
+backend/
 ├── main.py                    # FastAPI app entry point
 ├── requirements.txt
 └── app/
@@ -59,7 +59,7 @@ export DATA_BASE_PATH="/data"    # default is /data; change if your data lives e
 ## Running the server
 
 ```bash
-uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+uvicorn main:app --host localhost --port 8000 --reload
 ```
 
 Interactive docs are available at `http://localhost:8000/docs`.
